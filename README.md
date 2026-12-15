@@ -73,6 +73,4 @@ Sales leadership needs real-time visibility into pipeline health, product-level 
 
 ---
 
-### Quick Tip Before You Upload
-* **Fix two minor typos in your `.pbix` titles (optional, takes 30 seconds):** On Page 1, `"Oppurtunity created in dealstage"` has a small spelling typo (`Opportunity`), and on the cover/Page 2, `"PERFOMANCE"` is missing an `R` (`PERFORMANCE`). Fixing those before exporting your PNG screenshots will make your portfolio look even sharper to hiring managers.
-* **Upload the 3 report screenshots** into an `images/` folder in your GitHub repo using the exact filenames listed in the `README.md` (`01_executive_overview.png`, `02_sales_segmentation.png`, `03_product_customer_insights.png`) so they render automatically on the main page.
+.
